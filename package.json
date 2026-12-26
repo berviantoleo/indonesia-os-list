@@ -13,7 +13,7 @@
   "dependencies": {
     "@mdi/font": "^7.4.47",
     "@oruga-ui/oruga-next": "^0.14.7",
-    "@oruga-ui/theme-oruga": "^0.10.0",
+    "@oruga-ui/theme-oruga": "^0.10.1",
     "bulma": "^1.0.4",
     "date-fns": "^4.4.0",
     "pinia": "^4.1.1",

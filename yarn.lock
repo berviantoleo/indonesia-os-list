@@ -379,10 +379,10 @@
   dependencies:
     vue-component-type-helpers "^3.3.13"
 
-"@oruga-ui/theme-oruga@^0.10.0":
-  version "0.10.0"
-  resolved "https://registry.yarnpkg.com/@oruga-ui/theme-oruga/-/theme-oruga-0.10.0.tgz#0f9c3f8f69d2a1be8d29f635eb2a85440a63f540"
-  integrity sha512-E+4f/aohXt9y/xL5wAgLkC5g/IzfHoEuT9JXnajJZeB1FqE6CGYeaxto1wMX40pi9WBLZ0l6y7M4Eg5KcXSHug==
+"@oruga-ui/theme-oruga@^0.10.1":
+  version "0.10.1"
+  resolved "https://registry.yarnpkg.com/@oruga-ui/theme-oruga/-/theme-oruga-0.10.1.tgz#67ec1fc983dc2f78742f26fc836b9d6100f81d1d"
+  integrity sha512-HbzgJPFzfOYz7IOKKDOtCJedN013baFkhcTuu+ue9TRnocKk75e/Bn1bdsJWMQM/2WCFsmYzFqhzupbtL2iU0A==
 
 "@oxc-project/types@0.163.0", "@oxc-project/types@=0.163.0":
   version "0.163.0"
